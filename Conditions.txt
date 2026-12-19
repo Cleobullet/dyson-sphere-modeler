@@ -1,0 +1,16 @@
+Dyson Sphere Modeler 1.0.0 • Édition communautaire gratuite
+
+Planificateur indépendant pour Dyson Sphere Program. Ce logiciel n'est ni officiel, ni approuvé, ni parrainé par le studio ou l'éditeur du jeu. Les noms de jeu et de produits identifient les logiciels concernés. Les droits de leurs titulaires restent réservés. Aucun fichier du jeu et aucune illustration extraite du jeu ne sont fournis.
+
+Conditions de partage de cette édition
+L’utilisation est gratuite. Vous pouvez installer et utiliser ce logiciel et partager gratuitement son archive complète, sans modification, avec les mentions et licences incluses. Cette autorisation concerne les éléments propres au projet et ne limite pas les droits accordés par les licences des composants tiers ni vos droits légaux impératifs. Les débits sont des estimations. Conservez une copie des plans importants. Aucune garantie supplémentaire de résultat n’est fournie.
+
+Origine et licences
+• Données de recettes et caractéristiques adaptées de FactorioLab, DSP 0.10.29.21950, © 2020–2026 Doug Broad, licence MIT dans ui/LICENSE-FactorioLab.txt. Données filtrées et libellés français adaptés par le projet.
+https://github.com/factoriolab/factoriolab/tree/main/public/data/dsp
+• Calcul linéaire par javascript-lp-solver 1.2.0, Unlicense, ui/LICENSE-solver.txt.
+https://github.com/JWally/jsLPSolver
+• Microsoft .NET et Windows Desktop 8.0.28. Voir Licences/DotNet.txt, DotNet-Notices.txt et WindowsDesktop.txt.
+• Microsoft WebView2 SDK 1.0.4402.50. Voir Licences/WebView2.txt et WebView2-Notices.txt. Le moteur WebView2 installé sur Windows est distinct et reste soumis aux conditions Microsoft.
+• Pictogrammes de l’édition communautaire créés pour ce projet. Aucun atlas graphique FactorioLab n’est inclus.
+

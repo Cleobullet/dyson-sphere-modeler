@@ -1,0 +1,11 @@
+Confidentialité • Dyson Sphere Modeler 1.0.0
+
+L’application fonctionne localement, sans compte utilisateur, serveur de plans, annonceur ni service d’analyse intégré par le projet. Le code de l’application n’envoie pas vos plans à l’auteur. L’import lit le fichier choisi et l’export produit un fichier JSON à l’endroit sélectionné. Toute personne recevant un export peut lire son titre et sa configuration. Vérifiez le contenu avant de le partager.
+
+Le dernier plan de travail et les préférences sont conservés dans le stockage local du profil WebView2 de l’application, sous %LOCALAPPDATA%\DysonSphereModeler\Profile. Ils persistent après fermeture. Pour les effacer, exportez vos plans à conserver, fermez toutes les versions du logiciel, puis supprimez uniquement ce dossier Profile. Cela efface les données locales de toutes les éditions utilisant ce profil. Les exports sont à supprimer séparément.
+
+Windows et Microsoft Edge WebView2 peuvent effectuer des mises à jour et transmettre à Microsoft des données techniques, y compris des diagnostics obligatoires et facultatifs. Les options de confidentialité de Windows permettent de gérer certaines collectes. Documentation Microsoft :
+https://learn.microsoft.com/fr-fr/microsoft-edge/webview2/concepts/data-privacy
+
+Si vous téléchargez l’archive depuis une plateforme ou y publiez un commentaire, ses règles de confidentialité s’appliquent séparément. Évitez les informations personnelles dans les rapports publics. Sur GitHub :
+https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement
