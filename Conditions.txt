@@ -1,4 +1,4 @@
-Dyson Sphere Modeler 1.0.0 • Édition communautaire gratuite
+Dyson Sphere Modeler 1.1.0 • Édition communautaire gratuite
 
 Planificateur indépendant pour Dyson Sphere Program. Ce logiciel n'est ni officiel, ni approuvé, ni parrainé par le studio ou l'éditeur du jeu. Les noms de jeu et de produits identifient les logiciels concernés. Les droits de leurs titulaires restent réservés. Aucun fichier du jeu et aucune illustration extraite du jeu ne sont fournis.
 
@@ -13,4 +13,5 @@ https://github.com/JWally/jsLPSolver
 • Microsoft .NET et Windows Desktop 8.0.28. Voir Licences/DotNet.txt, DotNet-Notices.txt et WindowsDesktop.txt.
 • Microsoft WebView2 SDK 1.0.4402.50. Voir Licences/WebView2.txt et WebView2-Notices.txt. Le moteur WebView2 installé sur Windows est distinct et reste soumis aux conditions Microsoft.
 • Pictogrammes de l’édition communautaire créés pour ce projet. Aucun atlas graphique FactorioLab n’est inclus.
+
 

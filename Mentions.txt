@@ -1,4 +1,4 @@
-Dyson Sphere Modeler • Édition communautaire 1.0.0
+Dyson Sphere Modeler • Édition communautaire 1.1.0
 
 Projet personnel proposé gratuitement depuis la France, sans activité commerciale liée au logiciel. Publication sous le pseudonyme Cleobullet.
 Profil du projet sur GitHub : https://github.com/Cleobullet
@@ -9,3 +9,4 @@ Assistance de la plateforme : https://support.github.com/
 Politique de confidentialité : https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement
 
 Les conditions de partage, les crédits et les licences figurent dans Conditions.txt, Licences et ui. Les informations sur le stockage local et les diagnostics figurent dans Confidentialite.txt.
+
